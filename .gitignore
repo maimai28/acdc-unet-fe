@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Los datos de ACDC (CC BY-NC-SA) no se suben
+datos/
+*.nii
+*.nii.gz
+*.zip
+
+# Los pesos van adjuntos al release, no dentro del repo
+*.pt
