@@ -30,7 +30,9 @@ ACDC tiene licencia CC BY-NC-SA 4.0, así que los datos no se suben a este repos
 
 ## Cómo correrlo
 
-En Colab: abre `notebooks/entrenar_colab.ipynb`, elige una GPU T4 y ejecuta todas las celdas. En tu computadora:
+En Colab: abre [el notebook](https://colab.research.google.com/github/maimai28/acdc-unet-fe/blob/main/notebooks/entrenar_colab.ipynb),
+elige una GPU T4 y ejecuta todas las celdas. Al final copia los resultados a la carpeta `acdc-resultados` de tu Drive.
+En tu computadora:
 
 ```bash
 pip install -r requirements.txt
