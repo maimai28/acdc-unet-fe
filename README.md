@@ -5,20 +5,51 @@
 Segmenta el ventrículo izquierdo (VI), el miocardio y el ventrículo derecho (VD) en resonancia magnética cardiaca, y mide la
 fracción de eyección (FE) a partir de los volúmenes.
 
-> **Estado: falta entrenar con los datos reales.** El código está completo y probado con corazones sintéticos, pero aquí
-> todavía no hay métricas, figuras ni pesos de ACDC.
+## Resultados
 
-## Qué falta para terminarlo
+Medidos una sola vez en 30 pacientes que la red nunca vio, 6 de cada grupo:
+
+| Medida | Resultado | Meta |
+| --- | --- | --- |
+| Dice del ventrículo izquierdo | **0.938** | ≥ 0.88 |
+| Dice del miocardio | **0.894** | ≥ 0.80 |
+| Dice del ventrículo derecho | **0.901** | ≥ 0.80 |
+| Error absoluto medio de la FE | **3.2 puntos** | ≤ 7 |
+
+El Dice se calcula en 3D, por paciente y fase, y luego se promedia. La FE predicha casi no tiene sesgo (−0.1 puntos), pero en un
+paciente individual la diferencia con la manual va de unos −9 a +9 puntos (límites de acuerdo del 95 %).
+
+![Bland–Altman de la FE en los 30 pacientes de prueba](results/bland_altman.png)
+
+![Tres cortes en diástole de patient003: imagen, segmentación manual y predicha](results/cortes.png)
+
+`patient003` es el primero de la lista de prueba, no uno elegido por verse bien.
+
+### Dónde falla
+
+- **Infarto previo es el grupo más difícil:** error de FE de 5.2 puntos, contra 1.9 en los normales. El peor caso es `patient052`
+  (FE manual de 34 %, predicha de 49 %): la red encuentra el VI en la base y lo pierde en los cortes medios y apicales.
+- **El VD en sístole** baja a un Dice de 0.87, contra 0.93 en diástole.
+- **El recorte de 224 mm** deja fuera el 7 % del corazón de `patient046` en diástole. En los demás pacientes pierde menos del 1 %.
+
+### Límites
+
+- Es una sola división y una sola semilla: no se midió cuánto cambian los números con otra.
+- Todos los pacientes son del mismo hospital. Esto no dice cómo funcionaría en otro equipo.
+- La red compara contra segmentaciones manuales, que también tienen error.
+- No sirve para diagnosticar.
+
+## Lista de entrega
 
 | Casilla | Estado |
 | --- | --- |
 | Repo público con licencia MIT; README que dice cómo bajar los datos | Listo |
-| Notebook de Colab de principio a fin en menos de 2 h | Escrito, sin correr en Colab |
-| División por paciente, con semilla fija y estratificada por grupo | Lista y probada con datos sintéticos |
-| Dice en prueba: VI ≥ 0.88, miocardio ≥ 0.80, VD ≥ 0.80 | Pendiente: necesita los datos |
-| Error medio de la FE ≤ 7 puntos y gráfica Bland–Altman | Pendiente: necesita los datos |
+| División por paciente, con semilla fija y estratificada por grupo | Lista: `results/splits.json` |
+| Dice en prueba: VI ≥ 0.88, miocardio ≥ 0.80, VD ≥ 0.80 | Cumple |
+| Error medio de la FE ≤ 7 puntos y gráfica Bland–Altman | Cumple |
 | Pruebas de Dice y volumen en GitHub Actions | Listas; corren con cada cambio |
-| Figura de 3 cortes: imagen, manual y predicha | Pendiente: la genera el entrenamiento |
+| Figura de 3 cortes: imagen, manual y predicha | Lista |
+| Notebook de Colab de principio a fin en menos de 2 h | Pendiente de correr en Colab. El entrenamiento tardó 1 h 40 min en 4 núcleos de CPU |
 | Release `v1.0` con los pesos adjuntos | Pendiente |
 
 ## Datos

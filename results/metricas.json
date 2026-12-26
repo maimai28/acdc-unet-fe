@@ -1,0 +1,616 @@
+{
+ "resumen": {
+  "dice_VD": 0.9011848099164304,
+  "dice_miocardio": 0.8941798581297036,
+  "dice_VI": 0.9383344415306112,
+  "fe_error_absoluto_medio": 3.162837351708068,
+  "fe_sesgo": -0.08999214812548803,
+  "fe_desviacion": 4.716502479676583,
+  "pacientes_sin_fe": 0
+ },
+ "epocas": 40,
+ "por_paciente": [
+  {
+   "paciente": "patient003",
+   "grupo": "DCM",
+   "dice_VD_ED": 0.9403100775193799,
+   "dice_miocardio_ED": 0.9066596748820136,
+   "dice_VI_ED": 0.9751693002257337,
+   "dice_VD_ES": 0.9463590483056957,
+   "dice_miocardio_ES": 0.9113780740927102,
+   "dice_VI_ES": 0.9597928723728297,
+   "fe_manual": 12.872772189871185,
+   "fe_predicha": 12.754241051603161
+  },
+  {
+   "paciente": "patient006",
+   "grupo": "DCM",
+   "dice_VD_ED": 0.8981153957668889,
+   "dice_miocardio_ED": 0.8264959291755593,
+   "dice_VI_ED": 0.9516220830961867,
+   "dice_VD_ES": 0.7907157878339435,
+   "dice_miocardio_ES": 0.846979107848673,
+   "dice_VI_ES": 0.9308550185873606,
+   "fe_manual": 14.360216055131309,
+   "fe_predicha": 19.882080030929828
+  },
+  {
+   "paciente": "patient007",
+   "grupo": "DCM",
+   "dice_VD_ED": 0.9660766088449471,
+   "dice_miocardio_ED": 0.9082366478089942,
+   "dice_VI_ED": 0.9776001800990545,
+   "dice_VD_ES": 0.8930845882969956,
+   "dice_miocardio_ES": 0.9057506458712085,
+   "dice_VI_ES": 0.9707001522070016,
+   "fe_manual": 10.476730987514188,
+   "fe_predicha": 12.02277294038848
+  },
+  {
+   "paciente": "patient009",
+   "grupo": "DCM",
+   "dice_VD_ED": 0.8249778172138421,
+   "dice_miocardio_ED": 0.9139324311167364,
+   "dice_VI_ED": 0.9777099453396749,
+   "dice_VD_ES": 0.6678736010533246,
+   "dice_miocardio_ES": 0.9125248508946322,
+   "dice_VI_ES": 0.9727370068363397,
+   "fe_manual": 14.975334742776607,
+   "fe_predicha": 12.635869565217389
+  },
+  {
+   "paciente": "patient013",
+   "grupo": "DCM",
+   "dice_VD_ED": 0.9445155100735529,
+   "dice_miocardio_ED": 0.9051045540155503,
+   "dice_VI_ED": 0.9689648321080866,
+   "dice_VD_ES": 0.8910187378849882,
+   "dice_miocardio_ES": 0.9107940873152286,
+   "dice_VI_ES": 0.9690838827006137,
+   "fe_manual": 30.863236553280913,
+   "fe_predicha": 29.257996427991554
+  },
+  {
+   "paciente": "patient022",
+   "grupo": "HCM",
+   "dice_VD_ED": 0.9436012142514779,
+   "dice_miocardio_ED": 0.842638036809816,
+   "dice_VI_ED": 0.9623723597705973,
+   "dice_VD_ES": 0.8349664775657556,
+   "dice_miocardio_ES": 0.825414364640884,
+   "dice_VI_ES": 0.9138755980861244,
+   "fe_manual": 64.9393605292172,
+   "fe_predicha": 64.89633626810566
+  },
+  {
+   "paciente": "patient024",
+   "grupo": "HCM",
+   "dice_VD_ED": 0.9417040358744395,
+   "dice_miocardio_ED": 0.9056302939711012,
+   "dice_VI_ED": 0.952963194011229,
+   "dice_VD_ES": 0.8687685260037725,
+   "dice_miocardio_ES": 0.9521609538002981,
+   "dice_VI_ES": 0.9354691075514874,
+   "fe_manual": 72.10377600821988,
+   "fe_predicha": 73.33818534691898
+  },
+  {
+   "paciente": "patient027",
+   "grupo": "HCM",
+   "dice_VD_ED": 0.8300547556276617,
+   "dice_miocardio_ED": 0.8866740868157442,
+   "dice_VI_ED": 0.9408263547650356,
+   "dice_VD_ES": 0.8924170616113745,
+   "dice_miocardio_ES": 0.9045736871823828,
+   "dice_VI_ES": 0.925531914893617,
+   "fe_manual": 69.63036963036963,
+   "fe_predicha": 70.49180327868852
+  },
+  {
+   "paciente": "patient035",
+   "grupo": "HCM",
+   "dice_VD_ED": 0.9600393700787402,
+   "dice_miocardio_ED": 0.9164580937563418,
+   "dice_VI_ED": 0.9681784685469284,
+   "dice_VD_ES": 0.8217442934424066,
+   "dice_miocardio_ES": 0.9327445027141411,
+   "dice_VI_ES": 0.925326574380971,
+   "fe_manual": 66.81345076060848,
+   "fe_predicha": 64.45580519305798
+  },
+  {
+   "paciente": "patient045",
+   "grupo": "MINF",
+   "dice_VD_ED": 0.9425604413435016,
+   "dice_miocardio_ED": 0.8817651956702748,
+   "dice_VI_ED": 0.9723514919244457,
+   "dice_VD_ES": 0.9098226263228499,
+   "dice_miocardio_ES": 0.8889276982186518,
+   "dice_VI_ES": 0.962023346303502,
+   "fe_manual": 29.705755084379057,
+   "fe_predicha": 29.58652034142556
+  },
+  {
+   "paciente": "patient046",
+   "grupo": "MINF",
+   "dice_VD_ED": 0.7390009360905455,
+   "dice_miocardio_ED": 0.9012827663134412,
+   "dice_VI_ED": 0.9679176755447942,
+   "dice_VD_ES": 0.7993115318416524,
+   "dice_miocardio_ES": 0.9003902238652701,
+   "dice_VI_ES": 0.8699774266365689,
+   "fe_manual": 42.18657159833631,
+   "fe_predicha": 50.70943861813695
+  },
+  {
+   "paciente": "patient048",
+   "grupo": "MINF",
+   "dice_VD_ED": 0.8998248686514886,
+   "dice_miocardio_ED": 0.880551724137931,
+   "dice_VI_ED": 0.9525704281394238,
+   "dice_VD_ES": 0.8762603116406966,
+   "dice_miocardio_ES": 0.9064308681672025,
+   "dice_VI_ES": 0.955193482688391,
+   "fe_manual": 32.494597097869715,
+   "fe_predicha": 26.659001314060447
+  },
+  {
+   "paciente": "patient051",
+   "grupo": "MINF",
+   "dice_VD_ED": 0.9439114391143911,
+   "dice_miocardio_ED": 0.8905434152001547,
+   "dice_VI_ED": 0.9735015772870662,
+   "dice_VD_ES": 0.8678705524763096,
+   "dice_miocardio_ES": 0.8874004344677769,
+   "dice_VI_ES": 0.959299101696795,
+   "fe_manual": 43.55882726234294,
+   "fe_predicha": 42.66716848576089
+  },
+  {
+   "paciente": "patient052",
+   "grupo": "MINF",
+   "dice_VD_ED": 0.9491502098671988,
+   "dice_miocardio_ED": 0.7349539768704272,
+   "dice_VI_ED": 0.6816050026055237,
+   "dice_VD_ES": 0.8229602510460251,
+   "dice_miocardio_ES": 0.7639751552795031,
+   "dice_VI_ES": 0.5559341283361726,
+   "fe_manual": 33.67061642923711,
+   "fe_predicha": 48.48863352485637
+  },
+  {
+   "paciente": "patient055",
+   "grupo": "MINF",
+   "dice_VD_ED": 0.941276837764823,
+   "dice_miocardio_ED": 0.8815904711858469,
+   "dice_VI_ED": 0.9506726457399103,
+   "dice_VD_ES": 0.7790085848795347,
+   "dice_miocardio_ES": 0.9096255029402661,
+   "dice_VI_ES": 0.9551269035532995,
+   "fe_manual": 28.15052508751459,
+   "fe_predicha": 27.01941603675707
+  },
+  {
+   "paciente": "patient062",
+   "grupo": "NOR",
+   "dice_VD_ED": 0.9616713792020107,
+   "dice_miocardio_ED": 0.9000145327713995,
+   "dice_VI_ED": 0.9770877820742194,
+   "dice_VD_ES": 0.8110497237569061,
+   "dice_miocardio_ES": 0.9308761479275255,
+   "dice_VI_ES": 0.9459842722702075,
+   "fe_manual": 56.79870280287236,
+   "fe_predicha": 53.675370988151386
+  },
+  {
+   "paciente": "patient064",
+   "grupo": "NOR",
+   "dice_VD_ED": 0.964319248826291,
+   "dice_miocardio_ED": 0.9200128493414712,
+   "dice_VI_ED": 0.9728766274023558,
+   "dice_VD_ES": 0.9396607257891346,
+   "dice_miocardio_ES": 0.9243775179974902,
+   "dice_VI_ES": 0.9104020191094285,
+   "fe_manual": 54.98994275104441,
+   "fe_predicha": 59.04362676603012
+  },
+  {
+   "paciente": "patient066",
+   "grupo": "NOR",
+   "dice_VD_ED": 0.9638139638139638,
+   "dice_miocardio_ED": 0.8824905234293088,
+   "dice_VI_ED": 0.9392931904937816,
+   "dice_VD_ES": 0.9358762886597938,
+   "dice_miocardio_ES": 0.9160900927425291,
+   "dice_VI_ES": 0.9405405405405406,
+   "fe_manual": 64.39617518592846,
+   "fe_predicha": 62.63029211169734
+  },
+  {
+   "paciente": "patient071",
+   "grupo": "NOR",
+   "dice_VD_ED": 0.9620865472610799,
+   "dice_miocardio_ED": 0.8946986201888163,
+   "dice_VI_ED": 0.9773428678961235,
+   "dice_VD_ES": 0.9272193211488251,
+   "dice_miocardio_ES": 0.9274595584494862,
+   "dice_VI_ES": 0.9620294599018003,
+   "fe_manual": 54.68300801936753,
+   "fe_predicha": 53.34032354703415
+  },
+  {
+   "paciente": "patient079",
+   "grupo": "NOR",
+   "dice_VD_ED": 0.9556554307116105,
+   "dice_miocardio_ED": 0.9488911988911989,
+   "dice_VI_ED": 0.9798107255520505,
+   "dice_VD_ES": 0.859363754138477,
+   "dice_miocardio_ES": 0.9477867616828833,
+   "dice_VI_ES": 0.9584187954503076,
+   "fe_manual": 57.65920826161791,
+   "fe_predicha": 57.75162982986167
+  },
+  {
+   "paciente": "patient083",
+   "grupo": "RV",
+   "dice_VD_ED": 0.890371925614877,
+   "dice_miocardio_ED": 0.8,
+   "dice_VI_ED": 0.8961073825503356,
+   "dice_VD_ES": 0.8876413635993816,
+   "dice_miocardio_ES": 0.872108583444848,
+   "dice_VI_ES": 0.8785261945883708,
+   "fe_manual": 54.75718533201189,
+   "fe_predicha": 51.72817809021675
+  },
+  {
+   "paciente": "patient087",
+   "grupo": "RV",
+   "dice_VD_ED": 0.9563322437348085,
+   "dice_miocardio_ED": 0.8815764300746126,
+   "dice_VI_ED": 0.9661703320665379,
+   "dice_VD_ES": 0.8757909962032182,
+   "dice_miocardio_ES": 0.9102545240547301,
+   "dice_VI_ES": 0.9420638390905116,
+   "fe_manual": 46.39776454865751,
+   "fe_predicha": 39.43734015345269
+  },
+  {
+   "paciente": "patient099",
+   "grupo": "RV",
+   "dice_VD_ED": 0.938309585492228,
+   "dice_miocardio_ED": 0.9228630993745657,
+   "dice_VI_ED": 0.9788700564971752,
+   "dice_VD_ES": 0.9124896803868381,
+   "dice_miocardio_ES": 0.9287010630023335,
+   "dice_VI_ES": 0.9424245545370274,
+   "fe_manual": 47.25187372246196,
+   "fe_predicha": 43.06273892511805
+  },
+  {
+   "paciente": "patient102",
+   "grupo": "NOR",
+   "dice_VD_ED": 0.9760316283666913,
+   "dice_miocardio_ED": 0.9284892322867007,
+   "dice_VI_ED": 0.9736143637782982,
+   "dice_VD_ES": 0.8790215368253124,
+   "dice_miocardio_ES": 0.9479667686926104,
+   "dice_VI_ES": 0.9334787350054525,
+   "fe_manual": 70.86662569145666,
+   "fe_predicha": 71.88194224055856
+  },
+  {
+   "paciente": "patient126",
+   "grupo": "RV",
+   "dice_VD_ED": 0.9160647795074245,
+   "dice_miocardio_ED": 0.8707893413775767,
+   "dice_VI_ED": 0.9735687115966059,
+   "dice_VD_ES": 0.8443133398885612,
+   "dice_miocardio_ES": 0.8739787936728663,
+   "dice_VI_ES": 0.8920560747663552,
+   "fe_manual": 55.18099980846582,
+   "fe_predicha": 61.44674085850557
+  },
+  {
+   "paciente": "patient129",
+   "grupo": "RV",
+   "dice_VD_ED": 0.9480530594779633,
+   "dice_miocardio_ED": 0.8803436861750827,
+   "dice_VI_ED": 0.9754758143383736,
+   "dice_VD_ES": 0.9312447237594972,
+   "dice_miocardio_ES": 0.914530452856333,
+   "dice_VI_ES": 0.9578503688092729,
+   "fe_manual": 56.467698719857104,
+   "fe_predicha": 57.878326996197714
+  },
+  {
+   "paciente": "patient132",
+   "grupo": "DCM",
+   "dice_VD_ED": 0.9700915564598169,
+   "dice_miocardio_ED": 0.9070983810709838,
+   "dice_VI_ED": 0.9753974660442916,
+   "dice_VD_ES": 0.9485625112538263,
+   "dice_miocardio_ES": 0.898761476369462,
+   "dice_VI_ES": 0.9750110659530804,
+   "fe_manual": 13.185225944012673,
+   "fe_predicha": 12.362046724953412
+  },
+  {
+   "paciente": "patient134",
+   "grupo": "HCM",
+   "dice_VD_ED": 0.9739183798711261,
+   "dice_miocardio_ED": 0.9195178159900727,
+   "dice_VI_ED": 0.9707033113846741,
+   "dice_VD_ES": 0.9445407279029463,
+   "dice_miocardio_ES": 0.9175412293853074,
+   "dice_VI_ES": 0.8344429649356414,
+   "fe_manual": 62.21094190637338,
+   "fe_predicha": 51.627906976744185
+  },
+  {
+   "paciente": "patient140",
+   "grupo": "RV",
+   "dice_VD_ED": 0.8925661914460286,
+   "dice_miocardio_ED": 0.7824655635450056,
+   "dice_VI_ED": 0.9217348927875244,
+   "dice_VD_ES": 0.8880634713101357,
+   "dice_miocardio_ES": 0.8985410587744894,
+   "dice_VI_ES": 0.9376181474480151,
+   "fe_manual": 55.79992214869599,
+   "fe_predicha": 56.55017571261226
+  },
+  {
+   "paciente": "patient146",
+   "grupo": "HCM",
+   "dice_VD_ED": 0.9758130535089677,
+   "dice_miocardio_ED": 0.928252175958598,
+   "dice_VI_ED": 0.9770635279915497,
+   "dice_VD_ES": 0.9138499587798846,
+   "dice_miocardio_ES": 0.9327265532251682,
+   "dice_VI_ES": 0.8991503509420022,
+   "fe_manual": 80.8398555087297,
+   "fe_predicha": 78.30559757942513
+  }
+ ],
+ "historia": [
+  {
+   "epoca": 1,
+   "VD": 0.2495,
+   "miocardio": 0.0871,
+   "VI": 0.3529
+  },
+  {
+   "epoca": 2,
+   "VD": 0.3181,
+   "miocardio": 0.4686,
+   "VI": 0.7629
+  },
+  {
+   "epoca": 3,
+   "VD": 0.4583,
+   "miocardio": 0.6207,
+   "VI": 0.8206
+  },
+  {
+   "epoca": 4,
+   "VD": 0.5562,
+   "miocardio": 0.708,
+   "VI": 0.8694
+  },
+  {
+   "epoca": 5,
+   "VD": 0.674,
+   "miocardio": 0.7998,
+   "VI": 0.8998
+  },
+  {
+   "epoca": 6,
+   "VD": 0.7716,
+   "miocardio": 0.7525,
+   "VI": 0.8916
+  },
+  {
+   "epoca": 7,
+   "VD": 0.8013,
+   "miocardio": 0.826,
+   "VI": 0.9169
+  },
+  {
+   "epoca": 8,
+   "VD": 0.7274,
+   "miocardio": 0.7867,
+   "VI": 0.875
+  },
+  {
+   "epoca": 9,
+   "VD": 0.7657,
+   "miocardio": 0.7759,
+   "VI": 0.8645
+  },
+  {
+   "epoca": 10,
+   "VD": 0.7384,
+   "miocardio": 0.7833,
+   "VI": 0.9238
+  },
+  {
+   "epoca": 11,
+   "VD": 0.8362,
+   "miocardio": 0.8155,
+   "VI": 0.9325
+  },
+  {
+   "epoca": 12,
+   "VD": 0.8431,
+   "miocardio": 0.8416,
+   "VI": 0.9168
+  },
+  {
+   "epoca": 13,
+   "VD": 0.8169,
+   "miocardio": 0.8362,
+   "VI": 0.9272
+  },
+  {
+   "epoca": 14,
+   "VD": 0.8399,
+   "miocardio": 0.8353,
+   "VI": 0.9194
+  },
+  {
+   "epoca": 15,
+   "VD": 0.87,
+   "miocardio": 0.8398,
+   "VI": 0.9289
+  },
+  {
+   "epoca": 16,
+   "VD": 0.8534,
+   "miocardio": 0.8465,
+   "VI": 0.9187
+  },
+  {
+   "epoca": 17,
+   "VD": 0.8297,
+   "miocardio": 0.863,
+   "VI": 0.9379
+  },
+  {
+   "epoca": 18,
+   "VD": 0.88,
+   "miocardio": 0.8647,
+   "VI": 0.938
+  },
+  {
+   "epoca": 19,
+   "VD": 0.8675,
+   "miocardio": 0.8653,
+   "VI": 0.9392
+  },
+  {
+   "epoca": 20,
+   "VD": 0.8505,
+   "miocardio": 0.869,
+   "VI": 0.9401
+  },
+  {
+   "epoca": 21,
+   "VD": 0.8751,
+   "miocardio": 0.8742,
+   "VI": 0.942
+  },
+  {
+   "epoca": 22,
+   "VD": 0.8923,
+   "miocardio": 0.8679,
+   "VI": 0.939
+  },
+  {
+   "epoca": 23,
+   "VD": 0.8151,
+   "miocardio": 0.8679,
+   "VI": 0.941
+  },
+  {
+   "epoca": 24,
+   "VD": 0.8748,
+   "miocardio": 0.8678,
+   "VI": 0.9385
+  },
+  {
+   "epoca": 25,
+   "VD": 0.8806,
+   "miocardio": 0.8733,
+   "VI": 0.9495
+  },
+  {
+   "epoca": 26,
+   "VD": 0.8863,
+   "miocardio": 0.8771,
+   "VI": 0.9433
+  },
+  {
+   "epoca": 27,
+   "VD": 0.8966,
+   "miocardio": 0.8797,
+   "VI": 0.9467
+  },
+  {
+   "epoca": 28,
+   "VD": 0.9022,
+   "miocardio": 0.8657,
+   "VI": 0.9443
+  },
+  {
+   "epoca": 29,
+   "VD": 0.899,
+   "miocardio": 0.88,
+   "VI": 0.9521
+  },
+  {
+   "epoca": 30,
+   "VD": 0.8974,
+   "miocardio": 0.8774,
+   "VI": 0.9484
+  },
+  {
+   "epoca": 31,
+   "VD": 0.8982,
+   "miocardio": 0.8782,
+   "VI": 0.9473
+  },
+  {
+   "epoca": 32,
+   "VD": 0.8992,
+   "miocardio": 0.8838,
+   "VI": 0.9487
+  },
+  {
+   "epoca": 33,
+   "VD": 0.9052,
+   "miocardio": 0.8831,
+   "VI": 0.9474
+  },
+  {
+   "epoca": 34,
+   "VD": 0.9068,
+   "miocardio": 0.884,
+   "VI": 0.9488
+  },
+  {
+   "epoca": 35,
+   "VD": 0.9063,
+   "miocardio": 0.8842,
+   "VI": 0.9494
+  },
+  {
+   "epoca": 36,
+   "VD": 0.9087,
+   "miocardio": 0.886,
+   "VI": 0.9508
+  },
+  {
+   "epoca": 37,
+   "VD": 0.9077,
+   "miocardio": 0.8865,
+   "VI": 0.9514
+  },
+  {
+   "epoca": 38,
+   "VD": 0.9069,
+   "miocardio": 0.8867,
+   "VI": 0.9513
+  },
+  {
+   "epoca": 39,
+   "VD": 0.9085,
+   "miocardio": 0.8863,
+   "VI": 0.9509
+  },
+  {
+   "epoca": 40,
+   "VD": 0.9083,
+   "miocardio": 0.8859,
+   "VI": 0.9507
+  }
+ ]
+}
